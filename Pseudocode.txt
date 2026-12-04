@@ -1,0 +1,41 @@
+PROGRAMMING Assignment 1
+Title: Solving lack of Learning Materials in Schools in Sierra Leone 
+Student: Ceju-O.A  Othman 
+PSEUDOCODE – MAIN PROGRAM
+START
+DECLARE  School Name AS String
+DECLARE  total pupils AS Integer 
+DECLARE materials needed AS Integer 
+DECLARE materials available AS Integer 
+DECLARE materials received AS Integer 
+
+DISPLAY  “Educational challenges  -  learning material system”
+INPUT  School Name 
+INPUT total pupils 
+INPUT materials needed 
+INPUT materials available 
+Shortage =materials needed -Materials available 
+IF SHORTAGE < 0
+Status =no shortage 
+DISPLAY “School has enough materials “
+ELSE 
+Request support DISPLAY “remaining shortage “
+ENDWHILE 
+Status =Solved 
+Check progress ENDIF 
+DISPLAY  School Name,  shortage,  Status 
+END
+Functions: Request support (shortage)
+DISPLAY “Request sent to government/NGO for shortage of school materials 
+RETURN  support received 
+End function. 
+Function: distribute materials 
+DISPLAY “distribute learning materials to Schools “
+End function 
+Function :check progress 
+DISPLAY “success “All pupils have materials “
+ELSE
+DISPLAY “still need support”
+ENDIF 
+END Function 
+
