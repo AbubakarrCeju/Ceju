@@ -1,0 +1,43 @@
+PROGRAMMING Assignment 1
+Title: Solving lack of Learning Materials in Schools in Sierra Leone
+Student: Ceju-O.A Othman
+Algorithm- systematically 
+1.	Start
+2.	Input School Name, total pupils, materials needed, materials available 
+3.	Calculate shortage= materials needed - materials available
+4.	If shortage < 0 THEN DISPLAY “No shortage”
+5.	ENDIF, Send request to government/NGO/Community for shortage of materials 
+6.	When shortage is > 0
+. INPUT  New materials received
+. Repeat request and distribute if still shortage 
+ENDWHILE
+7.	Check progress 
+If there is no shortage THEN DISPLAY “Solved”
+ELSE DISPLAY “Still need support”
+8.	DISPLAY final report: School Name, shortage, Status
+9.	End
+Variables 	Constants	Data types
+School name	String	Name of school 
+Total pupils 	Integer	Number of pupils 
+Materials needed	Integer	Total number of materials needed
+Materials  available 	Integer	Total number of materials available 
+Materials received 	Integer 	Total number of materials received 
+
+
+
+Sample scenarios 
+Scenario1
+No shortage: pupils 100, materials needed 100, Materials available 100 
+Output : “no shortage”
+Scenario 2
+Shortage solved: pupils 100, materials needed 100, Materials available 80
+Shortage =20, request for 20, receive 20
+Shortage =0
+Output: solved
+Scenario 3
+Partial support : materials needed 150, materials available 50.
+ Shortage= 100, receive 60,shortage =40
+Request again until 0
+
+
+
