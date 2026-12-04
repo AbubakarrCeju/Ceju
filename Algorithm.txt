@@ -1,0 +1,59 @@
+PROG101 Assignment 1
+Title: Solving Lack of Learning Materials in Primary Schools in Freetown
+Student: Ceju [Add Your Surname]
+Student ID: [Add Your ID]
+
+ALGORITHM - STEP BY STEP
+
+
+1. START
+2. INPUT schoolName, totalPupils, materialsNeeded, materialsAvailable
+3. CALCULATE shortage = materialsNeeded - materialsAvailable
+4. IF shortage <= 0 THEN
+     DISPLAY "No Shortage"
+     GO TO Step 9
+   ENDIF
+5. CALL RequestSupport(shortage)
+   - Send request to Government / NGO / Community for shortage books
+6. CALL DistributeMaterials(shortage)
+   - Share books fairly to Class 1 to Class 6
+7. WHILE shortage > 0 DO:
+     - INPUT newMaterialsReceived
+     - materialsAvailable = materialsAvailable + newMaterialsReceived
+     - shortage = materialsNeeded - materialsAvailable
+     - REPEAT Request and Distribute if still shortage
+   ENDWHILE
+8. CALL CheckProgress()
+   - IF shortage == 0 THEN DISPLAY "Solved"
+   - ELSE DISPLAY "Still need support"
+9. DISPLAY final report: schoolName, shortage, status
+10. END
+
+VARIABLES, CONSTANTS & DATA TYPES
+
+
+schoolName - String - Name of school
+totalPupils - Integer - Number of pupils
+materialsNeeded - Integer - Books needed
+materialsAvailable - Integer - Books available
+shortage - Integer - Needed - Available
+newMaterialsReceived - Integer - Books just received
+status - String - "Solved" / "Not Solved" / "No Shortage"
+MIN_BOOKS_PER_PUPIL - Constant = 1 - Every pupil needs 1 book
+
+SAMPLE SCENARIOS
+
+
+Scenario 1 - No Shortage:
+School A, Pupils 100, Needed 100, Available 100
+Shortage = 0 -> Output: "No Shortage"
+
+Scenario 2 - Shortage Solved:
+School B, Pupils 200, Needed 200, Available 120
+Shortage = 80 -> Request 80 -> Receive 80 -> Shortage = 0
+Output: "Solved"
+
+Scenario 3 - Partial Support:
+School C, Needed 150, Available 50
+Shortage = 100 -> Receive 60 -> Shortage = 40
+WHILE repeats -> Request again -> Until 0
