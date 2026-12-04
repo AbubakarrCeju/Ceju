@@ -1,8 +1,8 @@
-# Lack of Learning Materials in Freetown
+# Lack of Learning Materials in schools in Sierra Leone 
 
-**Name:** Abubakarr Ceju Othman
-**Course:** PROG101
-**Topic:** Lack of Learning Materials in Freetown
+Name:Ceju-O.A Othman 
+Course:PROGRAMMING 
+Topic: Lack of Learning Materials in Schools in Sierra Leone 
 
 ## Problem
 Schools in Freetown do not have enough learning materials like textbooks, pens and notebooks.
